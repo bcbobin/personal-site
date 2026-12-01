@@ -42,6 +42,17 @@ projects:
       A free, phone-friendly charades game for two teams sharing one phone. Themed word lists
       for every major holiday, a round timer and scoring, with no app or sign-up.
     tags: [JavaScript, HTML/CSS, SEO, GitHub Pages]
+  - name: WorkWise
+    # No url until the Play Store listing is live; the card shows the status instead.
+    status: Coming soon to Google Play
+    description: >-
+      An Android app that fits exercise into a desk day: short "exercise snacks" through the
+      day, plus full superset workouts with rest timers, planned from published research. No
+      account, and your data stays on your phone.
+    tags: [Flutter, Dart, SQLite, Health Connect]
+    links:
+      - name: Privacy policy
+        url: /workwise/privacy/
 
 experience:
   - role: Software Developer

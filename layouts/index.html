@@ -91,12 +91,22 @@
             {{- range $d.projects }}
             <article class="project">
                 <div class="project-head">
+                    {{- if .url }}
                     <h3><a href="{{ .url }}">{{ .name }}</a></h3>
                     <a class="host" href="{{ .url }}">{{ (urls.Parse .url).Host }} {{ partial "site-icon.html" "external" }}</a>
+                    {{- else }}
+                    <h3>{{ .name }}</h3>
+                    {{- with .status }}<span class="when">{{ . }}</span>{{ end }}
+                    {{- end }}
                 </div>
                 <p>{{ .description }}</p>
                 <p class="tags">{{ delimit .tags " · " }}</p>
-                {{- with .repo }}<p class="repo"><a href="{{ . }}">{{ partial "site-icon.html" "github" }} View source</a></p>{{ end }}
+                {{- if or .repo .links }}
+                <p class="repo">
+                    {{- with .repo }}<a href="{{ . }}">{{ partial "site-icon.html" "github" }} View source</a>{{ end }}
+                    {{- range .links }}<a href="{{ .url }}">{{ partial "site-icon.html" (.icon | default "file") }} {{ .name }}</a>{{ end }}
+                </p>
+                {{- end }}
             </article>
             {{- end }}
             <a class="project more" href="https://github.com/bcbobin">
