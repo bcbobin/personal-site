@@ -289,6 +289,8 @@ h3 a:hover { color: var(--accent); }
 
 .host .icon { width: 14px; height: 14px; }
 
+.repo { display: flex; flex-wrap: wrap; gap: 4px 20px; }
+
 .host:hover, .repo a:hover { text-decoration: underline; }
 
 .project p { margin-top: 6px; }
