@@ -53,6 +53,17 @@ projects:
     links:
       - name: Privacy policy
         url: /workwise/privacy/
+  - name: PeckWise
+    # In development; no store listing yet, so the card shows the status instead of a url.
+    status: In development
+    description: >-
+      An Android nutrition tracker: a food diary backed by USDA nutrition data, a weight trend,
+      saved meals and a recipe book. Optional AI features suggest meals that fit what's left of
+      your day and import recipes from a link or a photo, using your own AI key.
+    tags: [Flutter, Dart, SQLite, USDA FoodData Central]
+    links:
+      - name: AI setup guide
+        url: /peckwise/setup/
 
 experience:
   - role: Software Developer
